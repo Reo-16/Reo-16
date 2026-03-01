@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Alvin 👋 
 
-<!--
-**Reo-16/Reo-16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛡️ Aspiring Cybersecurity Professional | Full-Stack Developer
+I am a college student currently studying offensive security. I enjoy dissecting complex systems and building tools that solve real-world problems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Current Focus
+- 🔍 **Security:** Learning Network Pentesting, Nmap, and Burp Suite.
+- 💻 **Development:** Building a medication reminder application for the elderly.
+- 🐧 **Environment:** Power user in Linux & Bash scripting.
+
+### 🛠️ Technical Toolbox
+- **Languages:** Python, JavaScript, Bash, HTML/CSS
+- **Security Tools:** Nmap, Burp Suite, Wireshark
+- **Platforms:** Linux (Ubuntu/Kali), Git, Web Security Labs
+
+### 📈 Proof of Work
+- **[Meditech Components Website]:** developer for a medical equipment corporate site.
+
+---
+
